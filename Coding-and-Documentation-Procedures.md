@@ -1,10 +1,12 @@
 ## Classes
 Classes will be named in Upper Camel Case
 ```python
-class ExampleClass(arg1, arg2):
+class ExampleClass(object):
 """Description of class on one line
 
 Further explanation if needed
+
+Also add __init__ function explanation in the class doctoring also
 
 Args:
    arg1(str): describe what arg1 represents.
@@ -14,7 +16,13 @@ Attributes:
    arg1(str): describe what arg1 represents
    arg2(float): describe what arg2 represents.
 
+   __init__(arg1, arg2):
+      self.arg1 = arg1
+      self.arg2 = arg2
+    
+
 ```
+
 
 ## Functions
 Functions will be named in snake_case with no capital letters
