@@ -1,4 +1,5 @@
 ## Functions
+```
 def example_function_docstring(arg1, arg2):
 """Give an one line description of the function.
 
@@ -12,3 +13,4 @@ Returns:
    bool: true for success, False for otherwise.
 
 """
+```
