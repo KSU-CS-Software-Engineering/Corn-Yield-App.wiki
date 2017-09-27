@@ -10,7 +10,8 @@ Args:
    arg2(str): describe what arg2 represents.
 
 Returns:
-   bool: true for success, False for otherwise.
+   bool: True if arg1 is equal to arg2, False otherwise
 
 """
+   return arg1 == arg2
 ```
