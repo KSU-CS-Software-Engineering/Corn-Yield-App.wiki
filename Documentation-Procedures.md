@@ -1,5 +1,5 @@
 ## Functions
-```
+```python
 def example_function_docstring(arg1, arg2):
 """Give an one line description of the function.
 
