@@ -1,3 +1,10 @@
+## Variables
+Variables will be named in snake_case with no capital letters.
+```python
+number_of_people = 5
+average_age_of_people = 34
+```
+
 ## Classes
 Classes will be named in Upper Camel Case
 ```python
