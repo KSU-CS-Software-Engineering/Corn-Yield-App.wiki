@@ -1,11 +1,16 @@
 ## Variables
 Variables will be named in snake_case with no capital letters.
+
 Add a comment above variables if your intentions are not obvious.
+
+Constants should be in snake_case with all capital letters
 ```python
 number_of_people = 5
 
-#Holds a handle(index) to a person in an array
+# Holds a handle(index) to a person in an array
 person_handle = None
+
+MAX_NUMBER_OF_PEOPLE = 10
 ```
 
 ## Classes
