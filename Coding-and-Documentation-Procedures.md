@@ -14,8 +14,7 @@ Attributes:
    arg1(str): describe what arg1 represents
    arg2(float): describe what arg2 represents.
 
-Provide 
-
+```
 
 ## Functions
 Functions will be named in snake_case with no capital letters
