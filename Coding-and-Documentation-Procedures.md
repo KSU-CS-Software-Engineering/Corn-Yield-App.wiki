@@ -1,7 +1,7 @@
 ## Classes
 Classes will be named in Upper Camel Case
 ```python
-class ExampleClassPerson(arg1, arg2)
+class ExampleClassPerson(arg1, arg2):
 """Description of class on one line
 
 Further explanation if needed
