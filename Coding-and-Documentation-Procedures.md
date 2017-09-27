@@ -13,14 +13,15 @@ Args:
    arg2(float): describe what arg1 represents.
 
 Attributes:
-   arg1(str): describe what arg1 represents
+   arg1(str): describe what arg1 represents.
    arg2(float): describe what arg2 represents.
+
+"""
 
    __init__(arg1, arg2):
       self.arg1 = arg1
       self.arg2 = arg2
-    
-
+ 
 ```
 
 
