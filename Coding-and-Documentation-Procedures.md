@@ -2,9 +2,10 @@
 Variables will be named in snake_case with no capital letters.
 Add a comment above variables if your intentions are not obvious.
 ```python
-#further describe a variable/set of variables if your intentions are not obvious
 number_of_people = 5
-average_age_of_people = 34
+
+#Holds a handle(index) to a person in an array
+person_handle = None
 ```
 
 ## Classes
