@@ -24,7 +24,7 @@ Cd into the directory that contains the cloned repository and run the command: `
 ## Creating a new branch for a feature:
 
 ### FOR WINDOWS & UNIX:
-Make sure that your command line instance is in the repository’s directory and run the command: `git checkout -b name_of_your_branch”. This will create a new branch and automatically switch the repository over to that new branch. In order to switch between multiple branches, the command is very similar: `git checkout name_of_branch_to_switch_to`. This will check out the specified branch for you to work on. Before creating a new branch or changing to a different branch, make sure all of your work is checked in and pushed. Before creating a new branch, always make sure that the branch you are creating from is the master branch. All branches should start from the master branch.
+Make sure that your command line instance is in the repository’s directory and run the command: `git checkout -b "name_of_your_branch”. This will create a new branch and automatically switch the repository over to that new branch. In order to switch between multiple branches, the command is very similar: `git checkout name_of_branch_to_switch_to`. This will check out the specified branch for you to work on. Before creating a new branch or changing to a different branch, make sure all of your work is checked in and pushed. Before creating a new branch, always make sure that the branch you are creating from is the master branch. All branches should start from the master branch.
 
 ## Committing and Pushing Changes:
 
