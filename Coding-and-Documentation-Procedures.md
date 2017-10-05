@@ -1,3 +1,12 @@
+## Sphinx
+To use Sphinx autodoc, in the root directory run these commands
+
+```sphinx-apidoc -o . corn_app```
+
+```make html```
+
+If you see a console output similar to ```File ./corn_app.rst already exists, skipping.``` after updating the corn_app package and running the sphinx-apidoc command, the corn_app.rst file will have to be deleted so newer documentation can be created.
+
 ## Variables
 Variables will be named in snake_case with no capital letters.
 
