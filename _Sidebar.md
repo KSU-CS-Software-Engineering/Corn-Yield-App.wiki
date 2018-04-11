@@ -1,7 +1,7 @@
 # Overview
 [[Installation]]
 
-[[Browser benefits]]
+[[Command Line Interface]]
 
 [[Features]]
 
