@@ -10,7 +10,7 @@
 
 [[Machine Learning]]
 
-# Style and Documentations
+# Style and Documentation
 
 [[Coding Standards]]
 
