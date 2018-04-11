@@ -3,9 +3,9 @@
 
 [[Command Line Interface]]
 
-[[Features]]
+[[Feature Extraction]]
 
-[[Examples]]
+[[Machine Learning]]
 
 # Test design
 [[Running a Test]]
