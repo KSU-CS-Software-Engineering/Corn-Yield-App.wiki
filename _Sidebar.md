@@ -1,5 +1,5 @@
 # Overview
-[[Quick start]]
+[[Installation]]
 
 [[Browser benefits]]
 
