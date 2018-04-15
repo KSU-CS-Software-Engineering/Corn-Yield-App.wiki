@@ -6,11 +6,11 @@ It is suggested to install this project under a virtual environment to avoid con
 
 After cloning the repository, download the project dependencies with:
 ```
-pip3 install -r requirements.txt
+$ pip3 install -r requirements.txt
 ```
 This will install all dependencies except openCV, which provides C bindings to image manipulation functions. This module can be installed through pip3, but your results may vary. 
 ```
-pip install opencv-python
+$ pip install opencv-python
 ```
 Our team ran into issues where the PIP package would lack the definitions and/or underlying C implementation of functions like ```adaptiveThreshold```, but there is no guarantee that this has not changed. If you run into any errors regarding OpenCV functions not existing, you'll have to install the binaries in your python environment manually.
 
