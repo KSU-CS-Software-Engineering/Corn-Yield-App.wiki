@@ -6,6 +6,8 @@
 
 [[Command Line Interface]]
 
+[[Image Naming Scheme ]]
+
 [[Feature Extraction]]
 
 [[Machine Learning]]
