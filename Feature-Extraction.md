@@ -10,10 +10,14 @@ While only two features are listed, they're are presumably more to be found. And
 The process of extracting these features from corn images will be explained below.
 ### Mask
 
-### Contour
+### Contouring
 With the ear of corn now isolated from its background, the next step is isolating each individual kernel from one of another. This is done by finding the contours between kernels, which is described as a curve of pixels of 
-similar intensity. In the context of this project, the contours will ideally trace the ridges between each kernels as they are darker than the kernels themselves. 
+similar intensity (intensity from 0 - 255 as contours are found from gray scale images). In the context of this project, the contours will ideally trace the ridges between each kernels as they are darker than the kernels themselves. The [OpenCV documentation](https://docs.opencv.org/trunk/d4/d73/tutorial_py_contours_begin.html) briefly goes over the implementation details along with how contours are stored.
 
-The effectiveness of this method can vary greatly by lighting though. In lighting conditions where shadows are diminished, such as extreme darkness, brightness, or unnatural lighting, these ridges won't be located and a number of kernels will be grouped together instead of being isolated.
+The effectiveness of this method can vary greatly by lighting though. In lighting conditions where shadows are diminished, such as extreme darkness, brightness, or unnatural lighting, these ridges won't be located and a number of kernels will be grouped together instead of being isolated. This is a portion of the project which should definitely be improved.
+
+Also, the average width/height of kernels are found in this process where each contour found is treated as a kernel.
+
 ### Kernel Counting
+
 
