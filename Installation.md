@@ -1,7 +1,3 @@
-# Corn Yield App
-
-Corn Yield App is a python script that estimates the kernel count of an ear of corn in an image using machine learning technology.
-
 ## Requirements and Installation
 * Python version 3.6
 * Pip3
