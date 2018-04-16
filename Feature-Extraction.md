@@ -16,6 +16,8 @@ similar intensity (intensity from 0 - 255 as contours are found from gray scale 
 
 The effectiveness of this method can vary greatly by lighting though. In lighting conditions where shadows are diminished, such as extreme darkness, brightness, or unnatural lighting, these ridges won't be located and a number of kernels will be grouped together instead of being isolated. This is a portion of the project which should definitely be improved.
 
+[[https://github.com/KSU-CS-Software-Engineering/Corn-Yield-App/blob/master/wiki_images/contoured_26_batch6.jpg]]
+
 Also, the average width/height of kernels are found in this process where each contour found is treated as a kernel.
 
 ### Kernel Counting
@@ -23,7 +25,11 @@ There are currently two counting methods that can be called on a contoured image
 
 The otsu method attempts to find finer contours using the contoured image from the previous step as a guideline with otsu thresholding. 
 
+[[https://github.com/KSU-CS-Software-Engineering/Corn-Yield-App/blob/master/wiki_images/otsu_26_batch6.jpg]]
+
 The [watershed method](https://en.wikipedia.org/wiki/Watershed_(image_processing)) involves creating a heightmap of a grayscale image then counting the number of enclosed sections. 
+
+[[https://github.com/KSU-CS-Software-Engineering/Corn-Yield-App/blob/master/wiki_images/watershed_26_batch6.jpg]]
 
 As of now the otsu method is used as the default kernel counting algorithm though neither is perfect. The otsu method usually undercounts the number of kernels while the watershed method consistently overcounts the number of kernels. 
 
