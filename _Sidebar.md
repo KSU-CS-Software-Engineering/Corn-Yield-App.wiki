@@ -18,7 +18,3 @@
 
 # Test design
 [[Running a Test]]
-
-# Other
-
-[[Troubleshooting]]
