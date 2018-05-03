@@ -9,6 +9,9 @@ While only two features are listed, they're are presumably more to be found. And
 ## Extraction process
 The process of extracting these features from corn images will be explained below.
 ### Mask
+Our approach was to first extract the corn image from its background. To accomplish this, we extracted the color yellow from the image(since corn kernels are generally some shade/tint of yellow). We used the HSV (Hue, Saturation, Value) representation of yellow because it is easier to manipulate for our purposes. After extracting yellow from the image, we had some yellow artifacts that would later affect our contouring in the section below. To remove them, we employed what are known as morphological transformations (erosion and dilation) in openCV. You can find the documnetation [here](https://docs.opencv.org/2.4/doc/tutorials/imgproc/erosion_dilatation/erosion_dilatation.html).
+This process can also help to sharpen the boundaries between kernels.
+Note: 
 
 ### Contouring
 With the ear of corn now isolated from its background, the next step is isolating each individual kernel from one of another. This is done by finding the contours between kernels, which is described as a curve of pixels of 
