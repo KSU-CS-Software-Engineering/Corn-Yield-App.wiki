@@ -9,9 +9,11 @@ While only two features are listed, they're are presumably more to be found. And
 ## Extraction process
 The process of extracting these features from corn images will be explained below.
 ### Mask
-Our approach was to first extract the corn image from its background. To accomplish this, we extracted the color yellow from the image(since corn kernels are generally some shade/tint of yellow). We used the HSV (Hue, Saturation, Value) representation of yellow because it is easier to manipulate for our purposes. After extracting yellow from the image, we had some yellow artifacts that would later affect our contouring in the section below. To remove them, we employed what are known as morphological transformations (erosion and dilation) in openCV. You can find the documnetation [here](https://docs.opencv.org/2.4/doc/tutorials/imgproc/erosion_dilatation/erosion_dilatation.html).
-This process can also help to sharpen the boundaries between kernels.
-Note: 
+Masking an image is the process of filtering an image to exclude pixels that do not have a desired quality.
+
+Our approach was to extract the corn ear from its background in the image. Since healthy kernels are generally some shade/tint of yellow, we focused on extracting the color yellow from the image. To accomplish this, we used openCV to mask the image and as such exclude pixels that were not yellow. You can find out more about color detection [here](https://www.pyimagesearch.com/2014/08/04/opencv-python-color-detection/). Since yellow is not just one value, we exclude a range of values to get the full range of yellow. RGB is not suitable for this kind of operation and so we used the HSV (Hue, Saturation, Value) representation of colors because it is easier to manipulate for our purposes. After extracting yellow from the image, we had some yellow artifacts that would later affect our contouring in the section below. To remove them, we employed what are known as morphological transformations (erosion and dilation) in openCV. You can find the documnetation [here](https://docs.opencv.org/2.4/doc/tutorials/imgproc/erosion_dilatation/erosion_dilatation.html).         
+
+Note: This process can also help to sharpen the boundaries between kernels.
 
 ### Contouring
 With the ear of corn now isolated from its background, the next step is isolating each individual kernel from one of another. This is done by finding the contours between kernels, which is described as a curve of pixels of 
